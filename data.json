@@ -1,0 +1,56 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin User",
+      "email": "admin@grandstay.com",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "name": "Receptionist User",
+      "email": "reception@grandstay.com",
+      "password": "recep123",
+      "role": "receptionist"
+    },
+    {
+      "id": 3,
+      "name": "Housekeeper User",
+      "email": "housekeeper@grandstay.com",
+      "password": "house123",
+      "role": "housekeeper"
+    }
+  ],
+  "rooms": [
+    {
+      "id": 1,
+      "roomNumber": "101",
+      "type": "Standard",
+      "price": 50,
+      "capacity": 2,
+      "status": "Available"
+    }
+  ],
+  "guests": [
+    {
+      "id": 1,
+      "fullName": "Ali Karimov",
+      "passportNumber": "AA1234567",
+      "phone": "+998901234567",
+      "email": "ali@example.com",
+      "address": "Tashkent, Uzbekistan"
+    }
+  ],
+  "bookings": [
+    {
+      "id": 1,
+      "guestId": 1,
+      "roomId": 1,
+      "checkInDate": "2026-06-24",
+      "checkOutDate": "2026-06-28",
+      "paymentStatus": "Paid",
+      "bookingStatus": "Confirmed"
+    }
+  ]
+}

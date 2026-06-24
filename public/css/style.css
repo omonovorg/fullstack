@@ -1,0 +1,243 @@
+/* Custom style overrides on top of Bootstrap for a luxurious GrandStay Hotel brand identity */
+
+:root {
+  --primary-color: #1e293b; /* Dark slate */
+  --accent-color: #b45309;  /* Amber-700 / Golden hotel brand accent */
+  --bg-color: #f8fafc;      /* Cool slate-50 background */
+  --card-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.05), 0 2px 4px -2px rgb(0 0 0 / 0.05);
+}
+
+body {
+  background-color: var(--bg-color);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: #334155;
+  overflow-x: hidden;
+}
+
+/* Auth Page CSS */
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.2), 0 8px 10px -6px rgb(0 0 0 / 0.2);
+  padding: 2.5rem;
+  border-top: 5px solid var(--accent-color);
+}
+
+/* Sidebar Navigation */
+.sidebar {
+  width: 260px;
+  background-color: var(--primary-color);
+  min-height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  transition: all 0.3s;
+  color: #94a3b8;
+  box-shadow: 4px 0 10px rgb(0 0 0 / 0.05);
+}
+
+.sidebar .brand {
+  padding: 1.5rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: white;
+  border-bottom: 1px solid #334155;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sidebar .brand span {
+  color: #fbbf24; /* Golden brand accent */
+}
+
+.sidebar-nav {
+  padding: 1rem 0;
+  list-style: none;
+  margin: 0;
+}
+
+.sidebar-nav-item a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0.85rem 1.5rem;
+  color: #cbd5e1;
+  text-decoration: none;
+  transition: all 0.2s;
+  font-weight: 500;
+}
+
+.sidebar-nav-item a:hover,
+.sidebar-nav-item.active a {
+  background-color: #334155;
+  color: white;
+  border-left: 4px solid #fbbf24;
+}
+
+.sidebar-footer {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 1rem 1.5rem;
+  border-top: 1px solid #334155;
+  background-color: #111827;
+}
+
+/* Main Content Area */
+.main-wrapper {
+  margin-left: 260px;
+  min-height: 100vh;
+  padding: 2rem;
+  transition: all 0.3s;
+}
+
+@media (max-width: 991.98px) {
+  .sidebar {
+    left: -260px;
+  }
+  .sidebar.active {
+    left: 0;
+  }
+  .main-wrapper {
+    margin-left: 0;
+    padding: 1.5rem;
+  }
+}
+
+/* Components Styling */
+.card-stat {
+  border: none;
+  border-radius: 10px;
+  background-color: white;
+  box-shadow: var(--card-shadow);
+  transition: transform 0.2s;
+}
+
+.card-stat:hover {
+  transform: translateY(-2px);
+}
+
+.card-luxury {
+  border: none;
+  border-radius: 12px;
+  background-color: white;
+  box-shadow: var(--card-shadow);
+}
+
+.card-luxury-header {
+  background-color: white;
+  border-bottom: 1px solid #f1f5f9;
+  padding: 1.25rem 1.5rem;
+  font-weight: 600;
+  color: var(--primary-color);
+}
+
+/* Table styling */
+.table-luxury {
+  vertical-align: middle;
+}
+
+.table-luxury th {
+  background-color: #f8fafc;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+  color: #64748b;
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.table-luxury td {
+  padding: 1rem 1.5rem;
+  color: #334155;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+/* Badges for Room Status */
+.badge-available {
+  background-color: #dcfce7;
+  color: #15803d;
+}
+
+.badge-occupied {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+
+.badge-cleaning {
+  background-color: #fef3c7;
+  color: #b45309;
+}
+
+.badge-maintenance {
+  background-color: #f1f5f9;
+  color: #475569;
+}
+
+/* Badges for Booking Status */
+.badge-confirmed {
+  background-color: #e0f2fe;
+  color: #0369a1;
+}
+
+.badge-checkedin {
+  background-color: #dcfce7;
+  color: #15803d;
+}
+
+.badge-checkedout {
+  background-color: #f1f5f9;
+  color: #475569;
+}
+
+.badge-cancelled {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+
+/* Badges for Payments */
+.badge-paid {
+  background-color: #dcfce7;
+  color: #15803d;
+}
+
+.badge-pending {
+  background-color: #fef3c7;
+  color: #b45309;
+}
+
+/* Forms */
+.form-control:focus, .form-select:focus {
+  border-color: #fbbf24;
+  box-shadow: 0 0 0 0.25rem rgba(251, 191, 36, 0.15);
+}
+
+/* Toast alert elements styling */
+.notification-container {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 9999;
+  min-width: 300px;
+}
+
+/* Loading overlays */
+.loading-spinner-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 3rem;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "GrandStay Hotel HMS",
+  "description": "A full-stack Hotel Management System for GrandStay Hotel with role-based access control for Admin, Receptionist, and Housekeeper roles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
